@@ -1,0 +1,14 @@
+{
+  "name": "copilot-ui-lifecycle-master",
+  "description": "UI/UX lifecycle orchestrator that manages a 7-phase design pipeline from idea to production code with quality gates. Part of the sdd-vscode-agents collection.",
+  "version": "1.0.0",
+  "author": { "name": "SufficientDaikon" },
+  "license": "MIT",
+  "homepage": "https://github.com/SufficientDaikon/copilot-ui-lifecycle-master",
+  "repository": "https://github.com/SufficientDaikon/copilot-ui-lifecycle-master",
+  "keywords": ["ui-ux", "lifecycle", "orchestrator", "design-pipeline", "quality-gates"],
+  "category": "Design",
+  "tags": ["sdd-vscode-agents"],
+  "agents": "agents/",
+  "hooks": "hooks.json"
+}

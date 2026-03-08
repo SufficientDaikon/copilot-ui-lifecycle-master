@@ -1,0 +1,20 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./scripts/detect-lifecycle-state.sh",
+        "windows": "powershell -ExecutionPolicy Bypass -File scripts\\detect-lifecycle-state.ps1",
+        "timeout": 15
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./scripts/on-pipeline-stop.sh",
+        "windows": "powershell -ExecutionPolicy Bypass -File scripts\\on-pipeline-stop.ps1",
+        "timeout": 10
+      }
+    ]
+  }
+}
